@@ -1,0 +1,120 @@
+{
+  "basics": {
+    "name": "Jiarui Zhang",
+    "label": "Incoming M.S. Student · HCP Lab, Sun Yat-sen University",
+    "email": "zhangjr79@mail2.sysu.edu.cn",
+    "url": "https://jrookie2005.github.io",
+    "summary": "Senior undergraduate in Artificial Intelligence at Sun Yat-sen University (Top 8%) and incoming M.S. student at HCP Lab, co-advised by Prof. Liang Lin and Assoc. Prof. Zhouxia Wang. Currently exploring Physical Intelligence, Embodied AI, and Vision-Language Models (VLMs).",
+    "location": {
+      "city": "Guangzhou",
+      "countryCode": "CN"
+    },
+    "profiles": [
+      {
+        "network": "GitHub",
+        "username": "Jrookie2005",
+        "url": "https://github.com/Jrookie2005"
+      },
+      {
+        "network": "Google Scholar",
+        "username": "qUaiBbgAAAAJ",
+        "url": "https://scholar.google.com/citations?user=qUaiBbgAAAAJ"
+      }
+    ]
+  },
+  "education": [
+    {
+      "institution": "Sun Yat-sen University (HCP Lab)",
+      "url": "https://www.sysu-hcp.net/",
+      "area": "Computer Science",
+      "studyType": "M.S. (Incoming)",
+      "startDate": "2027-09",
+      "endDate": "2030-06",
+      "courses": ["Co-advised by Prof. Liang Lin and Assoc. Prof. Zhouxia Wang"]
+    },
+    {
+      "institution": "Sun Yat-sen University (School of Artificial Intelligence)",
+      "url": "https://sai.sysu.edu.cn/",
+      "area": "Artificial Intelligence",
+      "studyType": "B.Eng.",
+      "startDate": "2023-09",
+      "endDate": "2027-06",
+      "score": "4.2/5.0 (Rank: 13/166, Top 8%)"
+    }
+  ],
+  "work": [
+    {
+      "name": "HCP Lab, Sun Yat-sen University",
+      "position": "Incoming M.S. Student & Research Assistant",
+      "startDate": "2026-10",
+      "endDate": "Present",
+      "summary": "Co-advised by Prof. Liang Lin and Assoc. Prof. Zhouxia Wang, exploring Physical Intelligence, Embodied AI, and Vision-Language Models (VLMs)."
+    },
+    {
+      "name": "School of Artificial Intelligence, Sun Yat-sen University",
+      "position": "Undergraduate Research Assistant",
+      "startDate": "2024-12",
+      "endDate": "2026-05",
+      "summary": "Advised by Assoc. Prof. Juepeng Zheng. Led AgroOmni (NeurIPS 2026 E&D Track, co-first author, 1st) and contributed to data/evaluation pipelines for related co-authored benchmarks."
+    }
+  ],
+  "publications": [
+    {
+      "name": "AgroOmni: A Large-Scale Multi-view Agricultural Dataset for Cross-Scale Multimodal Reasoning",
+      "publisher": "NeurIPS 2026 (Evaluations & Datasets Track, Poster)",
+      "releaseDate": "2026-03-15",
+      "url": "https://arxiv.org/abs/2603.14342"
+    },
+    {
+      "name": "Can Large Multimodal Models Understand Agricultural Scenes? Benchmarking with AgroMind",
+      "publisher": "NeurIPS 2025 (Datasets & Benchmarks Track)",
+      "releaseDate": "2025-05-18",
+      "url": "https://arxiv.org/abs/2505.12207"
+    },
+    {
+      "name": "AgroCoT: A Chain-of-Thought Benchmark for Evaluating Reasoning in Vision-Language Models for Agriculture",
+      "publisher": "arXiv:2511.23253",
+      "releaseDate": "2025-11-28",
+      "url": "https://arxiv.org/abs/2511.23253"
+    },
+    {
+      "name": "AgroTools: A Benchmark for Tool-Augmented Multimodal Agents in Agriculture",
+      "publisher": "arXiv:2605.22366",
+      "releaseDate": "2026-05-21",
+      "url": "https://arxiv.org/abs/2605.22366"
+    },
+    {
+      "name": "Topology-Aware Neighborhood Learning for Source-Free Cross-Scene Hyperspectral Image Classification",
+      "publisher": "arXiv:2608.05964",
+      "releaseDate": "2026-08-06",
+      "url": "https://arxiv.org/abs/2608.05964"
+    }
+  ],
+  "awards": [
+    {
+      "title": "Second-Class Scholarship (2024, 2025)",
+      "date": "2025-10-01",
+      "awarder": "Sun Yat-sen University"
+    },
+    {
+      "title": "Second Prize, 1st SYSU AI Challenge (NeuronSpark 2025)",
+      "date": "2025-06-01",
+      "awarder": "Sun Yat-sen University"
+    },
+    {
+      "title": "Third Prize, SYSU Freshman Programming Contest (SYSUNVCPC 2024)",
+      "date": "2024-05-01",
+      "awarder": "Sun Yat-sen University"
+    }
+  ],
+  "languages": [
+    { "language": "Chinese", "fluency": "Native" },
+    { "language": "English", "fluency": "Fluent (CET-4: 591, CET-6: 586)" }
+  ],
+  "interests": [
+    {
+      "name": "Research",
+      "keywords": ["Physical Intelligence", "Embodied AI", "Vision-Language Models (VLMs)"]
+    }
+  ]
+}

@@ -1,0 +1,136 @@
+cv:
+  name: Jiarui Zhang
+  label: Incoming M.S. Student · HCP Lab, Sun Yat-sen University
+  email: zhangjr79@mail2.sysu.edu.cn
+  location: Guangzhou, China
+  website: https://jrookie2005.github.io
+  summary: >
+    Senior undergraduate in Artificial Intelligence at Sun Yat-sen University (Top 8%) and incoming M.S. student at the Human Cyber Physical Intelligence Integration Lab (HCP Lab), co-advised by Prof. Liang Lin and Assoc. Prof. Zhouxia Wang. Currently exploring Physical Intelligence, Embodied AI, and Vision-Language Models (VLMs).
+
+  social_networks:
+    - network: GitHub
+      username: Jrookie2005
+    - network: Google Scholar
+      username: qUaiBbgAAAAJ
+
+  sections:
+    Education:
+      - institution: Sun Yat-sen University
+        location: Guangzhou, China
+        url: https://www.sysu-hcp.net/
+        area: Computer Science (HCP Lab)
+        studyType: M.S. (Incoming)
+        start_date: 2027-09
+        end_date: 2030-06
+        highlights:
+          - "Co-advised by Prof. Liang Lin and Assoc. Prof. Zhouxia Wang."
+          - "Exploring Physical Intelligence, Embodied AI, and Vision-Language Models (VLMs)."
+
+      - institution: Sun Yat-sen University
+        location: Zhuhai, China
+        url: https://sai.sysu.edu.cn/
+        area: Artificial Intelligence
+        studyType: B.Eng.
+        start_date: 2023-09
+        end_date: 2027-06
+        highlights:
+          - "Major GPA: 4.2/5.0 · Rank: 13/166 (Top 8%) · English: CET-4 (591), CET-6 (586)."
+          - "Selected Coursework: Numerical Computing (100), Database Systems (99), Machine Learning (97), Operating Systems (96), Computer Networks (96), Principles of AI (94), Discrete Mathematics (94)."
+
+    Experience:
+      - company: Human Cyber Physical Intelligence Integration Lab (HCP Lab), Sun Yat-sen University
+        position: Incoming M.S. Student & Research Assistant
+        location: Guangzhou, China
+        start_date: 2026-10
+        end_date: present
+        summary: "Co-advised by Prof. Liang Lin and Assoc. Prof. Zhouxia Wang."
+        highlights:
+          - "Exploring Physical Intelligence, Embodied AI, and Vision-Language Models (VLMs)."
+
+      - company: School of Artificial Intelligence, Sun Yat-sen University
+        position: Undergraduate Research Assistant
+        location: Zhuhai, China
+        start_date: 2024-12
+        end_date: 2026-05
+        summary: "Advised by Assoc. Prof. Juepeng Zheng."
+        highlights:
+          - "Led AgroOmni (co-first author, listed first; accepted to NeurIPS 2026 Evaluations & Datasets Track): constructed a 268K-QA multi-view (Ground/UAV/Satellite) dataset and trained AgroNVILA, surpassing GPT-5.2 by +12.57% on AgroMind."
+          - "Contributed to data curation, annotation tooling, and benchmark evaluation across related co-authored works (AgroMind, AgroCoT, AgroTools)."
+
+    Publications:
+      - title: "AgroOmni: A Large-Scale Multi-view Agricultural Dataset for Cross-Scale Multimodal Reasoning"
+        authors:
+          - "Jiarui Zhang* (Co-first, 1st)"
+          - "Junqi Hu*"
+          - "Zurong Mai et al."
+        publisher: "NeurIPS 2026 (Evaluations & Datasets Track, Poster)"
+        releaseDate: 2026-03
+        url: https://arxiv.org/abs/2603.14342
+        summary: "Co-first author (listed first). Large-scale multi-view (Ground/UAV/Satellite) VQA corpus (268K+ QA pairs, 14 tasks) and AgroNVILA baseline achieving SOTA cross-scale multimodal reasoning."
+
+      - title: "Can Large Multimodal Models Understand Agricultural Scenes? Benchmarking with AgroMind"
+        authors:
+          - "Qingmei Li*"
+          - "Yang Zhang*"
+          - "Zurong Mai*"
+          - "... Jiarui Zhang et al."
+        publisher: "NeurIPS 2025 (Datasets & Benchmarks Track)"
+        releaseDate: 2025-05
+        url: https://arxiv.org/abs/2505.12207
+
+      - title: "Topology-Aware Neighborhood Learning for Source-Free Cross-Scene Hyperspectral Image Classification"
+        authors:
+          - "Qingmei Li"
+          - "Juepeng Zheng"
+          - "Jiarui Zhang"
+          - "Jianxi Huang"
+          - "Haohuan Fu"
+        publisher: "arXiv:2608.05964"
+        releaseDate: 2026-08
+        url: https://arxiv.org/abs/2608.05964
+
+      - title: "AgroTools: A Benchmark for Tool-Augmented Multimodal Agents in Agriculture"
+        authors:
+          - "Zi Ye"
+          - "Yibin Wen"
+          - "Xiaoya Fan"
+          - "... Jiarui Zhang et al."
+        publisher: "arXiv:2605.22366"
+        releaseDate: 2026-05
+        url: https://arxiv.org/abs/2605.22366
+
+      - title: "AgroCoT: A Chain-of-Thought Benchmark for Evaluating Reasoning in Vision-Language Models for Agriculture"
+        authors:
+          - "Yibin Wen*"
+          - "Qingmei Li*"
+          - "Zi Ye*"
+          - "Jiarui Zhang* et al."
+        publisher: "arXiv:2511.23253"
+        releaseDate: 2025-11
+        url: https://arxiv.org/abs/2511.23253
+
+    Awards:
+      - title: "Second-Class Scholarship (Two Consecutive Years)"
+        date: 2025-10
+        awarder: Sun Yat-sen University
+        summary: "Awarded in both 2024 and 2025 for academic excellence."
+
+      - title: "Second Prize, 1st SYSU Artificial Intelligence Challenge (NeuronSpark 2025)"
+        date: 2025-06
+        awarder: Sun Yat-sen University
+
+      - title: "Third Prize, SYSU Freshman Programming Contest (SYSUNVCPC 2024)"
+        date: 2024-05
+        awarder: Sun Yat-sen University
+
+    Languages:
+      - name: Chinese
+        summary: "Native"
+
+      - name: English
+        summary: "Fluent (CET-4: 591, CET-6: 586)"
+
+    Interests:
+      - name: Research
+        icon: fa-solid fa-microscope
+        keywords: "Physical Intelligence, Embodied AI, Vision-Language Models (VLMs)"
